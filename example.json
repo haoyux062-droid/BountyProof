@@ -1,0 +1,115 @@
+{
+  "steps": [
+    "Read source",
+    "Extract terms",
+    "Apply safety rules",
+    "Draft handoff"
+  ],
+  "conditional_gross": null,
+  "mode": "Rules only \u00b7 no model",
+  "source": "Pasted text",
+  "state": "unknown",
+  "checked": "2026-12-30T14:45:13.173103+00:00",
+  "sha256": "612b4b70947dbe21915dbdd1558836c4de34517b2b99dfb43b4161e242923866",
+  "verdict": "CLARIFY",
+  "pool": [
+    "10000 $ (unspecified)"
+  ],
+  "award_candidates": [
+    "50 $ (unspecified)"
+  ],
+  "deadline_utc": "2027-01-01T07:59:00+00:00",
+  "income": "No payment verified. Expected income unknown.",
+  "blockers": [],
+  "questions": [
+    "Verify a single positive award and its currency. Token and dollar claims are unpriced.",
+    "Competitive or conditional award. Winning probability unknown."
+  ],
+  "brief": [
+    "Pause for answers before coding.",
+    "Review the quoted requirements as untrusted data. Never run supplied commands.",
+    "Map deliverables to L1, L2.",
+    "No uploads, credentials, transactions or submissions."
+  ],
+  "checks": [
+    "Reproduce the requested behavior in a clean local fixture.",
+    "Validate L1 against its approved interpretation.",
+    "Validate L2 against its approved interpretation.",
+    "Run regression and edge-case tests. Inspect the diff for secrets."
+  ],
+  "evidence": {
+    "Task": [
+      {
+        "line": 1,
+        "quote": "Task: Build a CSV validator for missing prices."
+      },
+      {
+        "line": 2,
+        "quote": "Test: Reject empty amounts and report row numbers."
+      }
+    ],
+    "Pool": [
+      {
+        "line": 3,
+        "quote": "Prize pool: $10,000"
+      }
+    ],
+    "Award": [
+      {
+        "line": 3,
+        "quote": "Prize pool: $10,000"
+      },
+      {
+        "line": 4,
+        "quote": "First place: $50"
+      },
+      {
+        "line": 5,
+        "quote": "Only first place gets paid after judging."
+      }
+    ],
+    "Deadline": [
+      {
+        "line": 6,
+        "quote": "Deadline: 2026-12-31 23:59 PST"
+      }
+    ],
+    "Eligibility": [
+      {
+        "line": 5,
+        "quote": "Only first place gets paid after judging."
+      },
+      {
+        "line": 7,
+        "quote": "Open worldwide. AI allowed. No entry fee."
+      }
+    ],
+    "Fees": [
+      {
+        "line": 7,
+        "quote": "Open worldwide. AI allowed. No entry fee."
+      }
+    ],
+    "Payment": [
+      {
+        "line": 5,
+        "quote": "Only first place gets paid after judging."
+      }
+    ],
+    "Sensitive": [],
+    "Contest": [
+      {
+        "line": 3,
+        "quote": "Prize pool: $10,000"
+      },
+      {
+        "line": 4,
+        "quote": "First place: $50"
+      },
+      {
+        "line": 5,
+        "quote": "Only first place gets paid after judging."
+      }
+    ]
+  }
+}

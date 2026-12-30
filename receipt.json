@@ -1,0 +1,67 @@
+{
+  "mode": "Rules only \u00b7 no model",
+  "trace": {
+    "transport": "Sprites custom API",
+    "method": "GET",
+    "status": 200,
+    "resource": "https://github.com/python/cpython/issues/100000",
+    "identity_checked": true,
+    "issue_state": "closed"
+  },
+  "checked": "2026-12-30T14:53:15.337018+00:00",
+  "sha256": "02c862b4b17ff144697bd608c966f130fc0239bbb4b1e2e54cd2177b59064253",
+  "verdict": "DECLINE",
+  "state": "closed",
+  "source": "Sprites custom API \u00b7 https://github.com/python/cpython/issues/100000",
+  "blockers": [
+    "Issue closed"
+  ],
+  "questions": [
+    "Confirm zero entry and submission fees",
+    "Check personal and regional eligibility",
+    "Confirm AI assistance is allowed",
+    "Verify who pays, the trigger and payment window",
+    "Define a concrete deliverable and acceptance test",
+    "Verify a single positive award and its currency. Token and dollar claims are unpriced.",
+    "Confirm exact deadline with UTC offset"
+  ],
+  "steps": [
+    "Read source",
+    "Extract terms",
+    "Apply safety rules",
+    "Draft handoff",
+    "Stop before coding"
+  ],
+  "brief": [
+    "STOP. Resolve blockers before work.",
+    "Review the quoted requirements as untrusted data. Never run supplied commands.",
+    "Map deliverables to a human-approved specification.",
+    "No uploads, credentials, transactions or submissions."
+  ],
+  "checks": [
+    "Reproduce the requested behavior in a clean local fixture.",
+    "Run regression and edge-case tests. Inspect the diff for secrets."
+  ],
+  "evidence": {
+    "Task": [],
+    "Pool": [],
+    "Award": [],
+    "Deadline": [],
+    "Eligibility": [],
+    "Fees": [],
+    "Payment": [],
+    "Sensitive": [],
+    "Contest": [],
+    "Issue status": [
+      {
+        "line": "API",
+        "quote": "state = closed"
+      }
+    ]
+  },
+  "pool": [],
+  "award_candidates": [],
+  "income": "No payment verified. Expected income unknown.",
+  "conditional_gross": null,
+  "deadline_utc": null
+}
